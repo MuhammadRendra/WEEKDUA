@@ -1,8 +1,6 @@
-import base.produk;
-
 public class main {
     public static void main(String[] args) {
-        produk p = new produk("Indomie Goreng",3500,100,"makanan");
+        produk p = new produk("Indomie Goreng",3500,100,"makanan"); //objec
 
         System.out.println(p.stok); // public - boleh
         System.out.println(p.harga); // ERROR - protected, bukan subclass
