@@ -23,6 +23,13 @@ public class produk {
         return stok;
     }
 
+    public void setHarga(double harga){
+        this.harga = harga;
+    }
+    public void setStok(int stok){
+        this.stok = stok;
+    }
+
     public void tampilInfo(){
         System.out.println("Produk : " + nama);
         System.out.println("Kategori : " + kategori);
