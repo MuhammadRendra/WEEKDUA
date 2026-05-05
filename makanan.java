@@ -5,8 +5,9 @@ public class makanan extends produk {
         this.expired = expired;
     }
 
-
-    public void tampilkanData(){
+@Override
+    public void tampilInfo(){
+        System.out.println("Makanan");
         super.tampilInfo();
         System.out.println("Masa Expired: " + expired + "Hari");
     }

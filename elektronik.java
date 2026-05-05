@@ -6,7 +6,9 @@ public class elektronik extends produk {
         this.garansi = garansi;
     }
 
-    public void tampilkanData() {
+    @Override
+    public void tampilInfo() {
+        System.out.println("Elektornik");
         super.tampilInfo();
         System.out.println("Masa garansi: " + garansi + "Hari");
     }
