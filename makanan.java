@@ -35,6 +35,9 @@ public class makanan extends produk {
         return hitungTotalHarga(jumlahBeli) * (persenDiskon / 100);
     }
 
+    public double hitungHargaSetelahDiskon(int jumlahBeli){
+        return hitungTotalHarga(jumlahBeli) - hitungDiskon(jumlahBeli);
+    }
     public void setExpired(int expired) {
         if (expired < 0) {
             System.out.println("Masa Expiried Tidak Boleh Negatif");
