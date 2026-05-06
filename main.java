@@ -10,5 +10,13 @@ public class main {
         hp.tampilInfo();
         indomie.tampilInfo();
         roti.tampilInfo();
+
+        System.out.println("====RINCIAN BIAYA PAJAK====");
+        double pajakLaptop = laptop.hitungPajak(1);
+        double totalLaptop = laptop.hitungHargaSetelahPajak(1);
+        System.out.println("Laptop x1 (PPN standar 11%");
+        System.out.println("Subtotal : Rp" + laptop.hitungTotalHarga(1));
+        System.out.println("Pajak : Rp" + pajakLaptop);
+        System.out.println("Total : Rp" + totalLaptop);
     }
 }
