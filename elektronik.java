@@ -25,6 +25,10 @@ public class elektronik extends produk {
         System.out.println("__________");
     }
 
+    public double hitungDiskon(int jumlahBeli){
+        return hitungTotalHarga(jumlahBeli) * PPN;
+    }
+
     public void setgaransi(int garansiTahun) {
         if (garansiTahun < 0) {
             System.out.println("Masa Berlaku Harus Lebih Dari 0 Hari");
