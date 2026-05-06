@@ -9,6 +9,10 @@ public class elektronik extends produk {
         this.garansiTahun = garansiTahun;
     }
 
+    public String getMerek(){
+        return merek;
+    }
+
     public void tampilkanData() {
         super.tampilInfo();
         System.out.println("Masa garansi: " + garansiTahun + "Hari");
