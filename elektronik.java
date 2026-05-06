@@ -12,6 +12,9 @@ public class elektronik extends produk {
     public String getMerek(){
         return merek;
     }
+    public int getGaransiTahun(){
+        return garansiTahun;
+    }
 
     public void tampilkanData() {
         super.tampilInfo();
