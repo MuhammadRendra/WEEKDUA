@@ -1,16 +1,16 @@
 public class elektronik extends produk {
     private int garansiTahun;
-    private String merek;
+    private String merk;
     private static final double PPN = 0.11;
 
     public elektronik(String nama, String merk, double harga ,int stok, int garansiTahun) {
         super(nama, harga, stok);
-        this.merek = merek;
+        this.merk = merk;
         this.garansiTahun = garansiTahun;
     }
 
-    public String getMerek(){
-        return merek;
+    public String getMerk(){
+        return merk;
     }
     public int getGaransiTahun(){
         return garansiTahun;
@@ -20,7 +20,9 @@ public class elektronik extends produk {
     public void tampilInfo() {
         System.out.println("[ELEKTRONIK]");
         System.out.println("Nama: " + getNama());
-        System.out.println("Merek: " + getMerek());
+        System.out.println("Merek: " + merk);
+        System.out.println("Harga: " + getHarga());
+        System.out.println("Stok: " + getStok());
         System.out.println("Masa garansi: " + garansiTahun + " Tahun");
         System.out.println("__________");
     }

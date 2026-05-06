@@ -19,6 +19,9 @@ public class makanan extends produk {
     @Override
     public void tampilInfo() {
         System.out.println("[MAKANAN]");
+        System.out.println("Nama: " + getNama());
+        System.out.println("Harga: " + getHarga());
+        System.out.println("Stok: " + getStok());
         System.out.println("Kategori: " + kategori);
         System.out.println("Expired: " + expired);
         System.out.println("__________");
