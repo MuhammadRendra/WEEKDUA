@@ -1,16 +1,15 @@
 
 
-public class produk {
+abstract class produk {
     private String nama;
-    String kategori;
+    
     private double harga;
     private int stok;
 
-    public produk(String nama, double harga, int stok, String kategori) {
+    public produk(String nama, double harga, int stok) {
         this.nama = nama;
         this.harga = harga;
         this.stok = stok;
-        this.kategori = kategori;
     }
 
     public String getNama(){
@@ -30,11 +29,7 @@ public class produk {
         this.stok = stok;
     }
 
-    public void tampilInfo(){
-        System.out.println("Produk : " + nama);
-        System.out.println("Kategori : " + kategori);
-        System.out.println("Harga : " + harga);
-        System.out.println("Stok : " + stok);
-        System.out.println("_____________");
-    }
+    public abstract void tampilInfo();
+    public abstract double hitungPajak(double harga);
+
 }
