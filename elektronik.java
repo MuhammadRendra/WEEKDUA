@@ -1,10 +1,11 @@
 public class elektronik extends produk {
     private int garansiTahun;
-    private String merk;
+    private String merek;
     private static final double PPN = 0.11;
 
-    public elektronik(String nama, double harga, int stok, String kategori, int garansiTahun) {
-        super(nama, harga, stok, kategori);
+    public elektronik(String nama, String merk, double harga ,int stok, int garansiTahun) {
+        super(nama, harga, stok);
+        this.merek = merek;
         this.garansiTahun = garansiTahun;
     }
 
