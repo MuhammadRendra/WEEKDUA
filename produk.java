@@ -39,9 +39,10 @@ abstract class produk {
         }else if(jumlahBeli > stok){
             System.out.println(" Stok " + nama + " Tidak cukup tersisa: " + stok);
             return;
+        }else{
+            stok -= jumlahBeli;
+            System.out.println(" Beli" + nama + "X" + jumlahBeli + " = Rp" + hitungTotalHarga(jumlahBeli) + " | Sisa stok: " + stok);
         }
-        stok -= jumlahBeli;
-        System.out.println(" Beli" + nama + "X" + jumlahBeli + " = Rp" + hitungTotalHarga(jumlahBeli) + " | Sisa stok: " + stok);
     }
 
     public abstract void tampilInfo();
