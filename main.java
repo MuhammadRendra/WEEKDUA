@@ -25,5 +25,15 @@ public class main {
         System.out.println("Subtotal : Rp" + hp.hitungTotalHarga(2));
         System.out.println("Pajak : Rp" + pajakHpCustom);
         System.out.println("Total : Rp" + (hp.hitungTotalHarga(2) + pajakHpCustom));
+
+        System.out.println("\n====RINCIAN DISKON MAKANAN====");
+
+        System.out.println("Indomie x10 (Diskon Otomatis)");
+        System.out.println("Subtotal : Rp" + indomie.hitungTotalHarga(10));
+        System.out.println("Pajak : Rp" + indomie.hitungDiskon(10));
+        System.out.println("Total : Rp" + indomie.hitungHargaSetelahDiskon(10));
+
+        
+
     }
 }
