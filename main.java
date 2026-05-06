@@ -19,11 +19,11 @@ public class main {
         System.out.println("Pajak : Rp" + pajakLaptop);
         System.out.println("Total : Rp" + totalLaptop);
 
-        double pajakHp = laptop.hitungPajak(1);
-        double totalHp = laptop.hitungHargaSetelahPajak(1);
+        double pajakHpCustom = hp.hitungPajak(2);
+        System.out.println("\nHP Samsung x2 (Pajak Custom 5%");
         System.out.println("Laptop x1 (PPN standar 11%");
-        System.out.println("Subtotal : Rp" + laptop.hitungTotalHarga(1));
-        System.out.println("Pajak : Rp" + pajakHp);
-        System.out.println("Total : Rp" + totalHp);
+        System.out.println("Subtotal : Rp" + hp.hitungTotalHarga(2));
+        System.out.println("Pajak : Rp" + pajakHpCustom);
+        System.out.println("Total : Rp" + (hp.hitungTotalHarga(2) + pajakHpCustom));
     }
 }
