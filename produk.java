@@ -2,7 +2,6 @@
 
 abstract class produk {
     private String nama;
-    
     private double harga;
     private int stok;
 
@@ -27,6 +26,10 @@ abstract class produk {
     }
     public void setStok(int stok){
         this.stok = stok;
+    }
+
+    public double hitungTotalHarga(int jumlahBeli){
+        return harga * jumlahBeli;
     }
 
     public abstract void tampilInfo();
