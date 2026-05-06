@@ -32,6 +32,18 @@ abstract class produk {
         return harga * jumlahBeli;
     }
 
+    public void beli(int jumlahBeli){
+        if (jumlahBeli <= 0) {
+            System.out.println("Jumlah beli harus lebih dari 0");
+            return;
+        }else if(jumlahBeli > stok){
+            System.out.println(" Stok " + nama + " Tidak cukup tersisa: " + stok);
+            return;
+        }
+        stok -= jumlahBeli;
+        System.out.println(" Beli" + nama + "X" + jumlahBeli + " = Rp" + hitungTotalHarga(jumlahBeli) + " | Sisa stok: " + stok);
+    }
+
     public abstract void tampilInfo();
     public abstract double hitungPajak(double harga);
 
