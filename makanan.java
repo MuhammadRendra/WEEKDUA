@@ -38,11 +38,9 @@ public class makanan extends produk {
     public double hitungHargaSetelahDiskon(int jumlahBeli){
         return hitungTotalHarga(jumlahBeli) - hitungDiskon(jumlahBeli);
     }
-    public void setExpired(int expired) {
-        if (expired < 0) {
-            System.out.println("Masa Expiried Tidak Boleh Negatif");
-        } else {
-            this.expired = expired;
-        }
+    
+    @Override
+    public double hitungPajak(double harga){
+        return harga * 0.10;
     }
 }
