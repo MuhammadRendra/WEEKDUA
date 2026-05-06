@@ -16,9 +16,13 @@ public class elektronik extends produk {
         return garansiTahun;
     }
 
-    public void tampilkanData() {
-        super.tampilInfo();
-        System.out.println("Masa garansi: " + garansiTahun + "Hari");
+    @Override
+    public void tampilInfo() {
+        System.out.println("[ELEKTRONIK]");
+        System.out.println("Nama: " + getNama());
+        System.out.println("Merek: " + getMerek());
+        System.out.println("Masa garansi: " + garansiTahun + " Tahun");
+        System.out.println("__________");
     }
 
     public void setgaransi(int garansiTahun) {
