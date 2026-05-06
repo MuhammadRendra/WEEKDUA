@@ -8,7 +8,9 @@ public class makanan extends produk {
         this.kategori = kategori;
     }
 
-    
+    public String getExpired(){
+        return expired;
+    }
     public void tampilkanData(){
         super.tampilInfo();
         System.out.println("Masa Expired: " + expired + "Hari");
