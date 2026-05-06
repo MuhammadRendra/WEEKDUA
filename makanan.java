@@ -27,6 +27,7 @@ public class makanan extends produk {
     public double hitungDiskon(int jumlahBeli) {
         if (jumlahBeli >= 10) {
             return hitungTotalHarga(jumlahBeli) * 0.05;
+        }else{
             return 0;
         }
     }
