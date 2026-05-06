@@ -32,6 +32,9 @@ public class elektronik extends produk {
         return hitungTotalHarga(jumlahBeli) * (persenPajak / 100);
     }
 
+    public double hitungHargaSetelahPajak(int jumlahBeli){
+        return hitungTotalHarga(jumlahBeli) + hitungPajak(jumlahBeli);
+    }
     public void setgaransi(int garansiTahun) {
         if (garansiTahun < 0) {
             System.out.println("Masa Berlaku Harus Lebih Dari 0 Hari");
